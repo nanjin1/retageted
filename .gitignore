@@ -1,0 +1,37 @@
+# --- logs / events / results ---
+scae/logs/**
+results/**
+**/lightning_logs/**
+**/events.out.tfevents.*
+
+# --- checkpoints / models / big assets ---
+**/*.ckpt
+**/*.pth
+**/*.pt
+**/*.pkl
+**/*.npz
+data/**
+!data/README*
+!data/*.md
+
+# --- isaac gym / binary dumps ---
+isaac-gym-preview-4
+isaac-gym-preview-4.1
+isaacgym/python/isaac-gym-preview-4
+
+# --- caches / eggs ---
+**/.cache/**
+**/__pycache__/**
+*.egg-info/**
+
+# --- archives ---
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# --- OS/editor junk ---
+.DS_Store
+
+Thumbs.db
+*.tfevents.*
