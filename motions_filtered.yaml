@@ -1,0 +1,2269 @@
+motions:
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Gestures_c3d-g1_retargeted/D6__CartWheel_stageii.npy
+  fps: 30.0
+  idx: 0
+  sub_motions:
+  - idx: 0
+    timings:
+      end: 4.766666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Gestures_c3d-g1_retargeted/D5___Random_Stuff_2_stageii.npy
+  fps: 30.0
+  idx: 1
+  sub_motions:
+  - idx: 1
+    timings:
+      end: 16.633333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Gestures_c3d-g1_retargeted/D3___Conversation_Gestures_stageii.npy
+  fps: 30.0
+  idx: 2
+  sub_motions:
+  - idx: 2
+    timings:
+      end: 50.733333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Gestures_c3d-g1_retargeted/D2___Wait_1_stageii.npy
+  fps: 30.0
+  idx: 3
+  sub_motions:
+  - idx: 3
+    timings:
+      end: 38.53333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Gestures_c3d-g1_retargeted/D1___Urban_1_stageii.npy
+  fps: 30.0
+  idx: 4
+  sub_motions:
+  - idx: 4
+    timings:
+      end: 15.366666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Gestures_c3d-g1_retargeted/Female1_Subj_Calibration_stageii.npy
+  fps: 30.0
+  idx: 5
+  sub_motions:
+  - idx: 5
+    timings:
+      end: 3.0
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1Running_c3d-g1_retargeted/Run_C25___quick_side_step_right_stageii.npy
+  fps: 30.0
+  idx: 6
+  sub_motions:
+  - idx: 6
+    timings:
+      end: 3.3333333333333335
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1Running_c3d-g1_retargeted/Run_C24___quick_side_step_left_stageii.npy
+  fps: 30.0
+  idx: 7
+  sub_motions:
+  - idx: 7
+    timings:
+      end: 2.966666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/s008-g1_retargeted/Run1_stageii.npy
+  fps: 30.0
+  idx: 8
+  sub_motions:
+  - idx: 8
+    timings:
+      end: 1.8333333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/s011-g1_retargeted/walkdog_stageii.npy
+  fps: 30.0
+  idx: 9
+  sub_motions:
+  - idx: 9
+    timings:
+      end: 16.3
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1Walking_c3d-g1_retargeted/Walk_B4___Stand_to_Walk_Back_stageii.npy
+  fps: 30.0
+  idx: 10
+  sub_motions:
+  - idx: 10
+    timings:
+      end: 12.966666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1Walking_c3d-g1_retargeted/Walk_B22___Side_step_left_stageii.npy
+  fps: 30.0
+  idx: 11
+  sub_motions:
+  - idx: 11
+    timings:
+      end: 4.633333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1Walking_c3d-g1_retargeted/Walk_B17___Walk_2_hop_2_walk_stageii.npy
+  fps: 30.0
+  idx: 12
+  sub_motions:
+  - idx: 12
+    timings:
+      end: 8.166666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1Walking_c3d-g1_retargeted/Male1_Cal_stageii.npy
+  fps: 30.0
+  idx: 13
+  sub_motions:
+  - idx: 13
+    timings:
+      end: 3.0
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1Walking_c3d-g1_retargeted/Walk_B13___Walk_turn_right_45_stageii.npy
+  fps: 30.0
+  idx: 14
+  sub_motions:
+  - idx: 14
+    timings:
+      end: 9.3
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1Walking_c3d-g1_retargeted/Walk_B23___Side_step_right_stageii.npy
+  fps: 30.0
+  idx: 15
+  sub_motions:
+  - idx: 15
+    timings:
+      end: 3.6
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1Walking_c3d-g1_retargeted/Walk_B21___Put_Down_Box_to_walk_stageii.npy
+  fps: 30.0
+  idx: 16
+  sub_motions:
+  - idx: 16
+    timings:
+      end: 6.966666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1Walking_c3d-g1_retargeted/Walk_B15___Walk_turn_around_stageii.npy
+  fps: 30.0
+  idx: 17
+  sub_motions:
+  - idx: 17
+    timings:
+      end: 11.4
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1Walking_c3d-g1_retargeted/Walk_B16___Walk_turn_change_stageii.npy
+  fps: 30.0
+  idx: 18
+  sub_motions:
+  - idx: 18
+    timings:
+      end: 12.133333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1Walking_c3d-g1_retargeted/Walk_B10___Walk_turn_left_45_stageii.npy
+  fps: 30.0
+  idx: 19
+  sub_motions:
+  - idx: 19
+    timings:
+      end: 8.433333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsExtended_c3d-g1_retargeted/Extended_1_stageii.npy
+  fps: 30.0
+  idx: 20
+  sub_motions:
+  - idx: 20
+    timings:
+      end: 20.066666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsExtended_c3d-g1_retargeted/Extended_3_stageii.npy
+  fps: 30.0
+  idx: 21
+  sub_motions:
+  - idx: 21
+    timings:
+      end: 53.03333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsExtended_c3d-g1_retargeted/Form_1_stageii.npy
+  fps: 30.0
+  idx: 22
+  sub_motions:
+  - idx: 22
+    timings:
+      end: 18.533333333333335
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsExtended_c3d-g1_retargeted/Extended_2_stageii.npy
+  fps: 30.0
+  idx: 23
+  sub_motions:
+  - idx: 23
+    timings:
+      end: 17.733333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E9___side_step_left_stageii.npy
+  fps: 30.0
+  idx: 24
+  sub_motions:
+  - idx: 24
+    timings:
+      end: 2.3
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E8___bounce_stageii.npy
+  fps: 30.0
+  idx: 25
+  sub_motions:
+  - idx: 25
+    timings:
+      end: 7.566666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E5___retreat_stageii.npy
+  fps: 30.0
+  idx: 26
+  sub_motions:
+  - idx: 26
+    timings:
+      end: 7.733333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E4___quick_advance_stageii.npy
+  fps: 30.0
+  idx: 27
+  sub_motions:
+  - idx: 27
+    timings:
+      end: 3.7333333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E20___dodge_right_stageii.npy
+  fps: 30.0
+  idx: 28
+  sub_motions:
+  - idx: 28
+    timings:
+      end: 2.8
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E17___block_middle_high_stageii.npy
+  fps: 30.0
+  idx: 29
+  sub_motions:
+  - idx: 29
+    timings:
+      end: 2.566666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E16___block_right_middle_stageii.npy
+  fps: 30.0
+  idx: 30
+  sub_motions:
+  - idx: 30
+    timings:
+      end: 2.5
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E14___block_right_low_stageii.npy
+  fps: 30.0
+  idx: 31
+  sub_motions:
+  - idx: 31
+    timings:
+      end: 2.966666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E11___block_left_high_stageii.npy
+  fps: 30.0
+  idx: 32
+  sub_motions:
+  - idx: 32
+    timings:
+      end: 2.7
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E19___dodge_left_stageii.npy
+  fps: 30.0
+  idx: 33
+  sub_motions:
+  - idx: 33
+    timings:
+      end: 2.2333333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E6___quick_retreat_stageii.npy
+  fps: 30.0
+  idx: 34
+  sub_motions:
+  - idx: 34
+    timings:
+      end: 5.366666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E22___duck_right_stageii.npy
+  fps: 30.0
+  idx: 35
+  sub_motions:
+  - idx: 35
+    timings:
+      end: 2.533333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E10___side_step_right_stageii.npy
+  fps: 30.0
+  idx: 36
+  sub_motions:
+  - idx: 36
+    timings:
+      end: 1.9333333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E7___super_fast_advance_stageii.npy
+  fps: 30.0
+  idx: 37
+  sub_motions:
+  - idx: 37
+    timings:
+      end: 4.266666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E2___Turn_around_left_stageii.npy
+  fps: 30.0
+  idx: 38
+  sub_motions:
+  - idx: 38
+    timings:
+      end: 13.1
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E1___Turn_around_right_stageii.npy
+  fps: 30.0
+  idx: 39
+  sub_motions:
+  - idx: 39
+    timings:
+      end: 14.366666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E19___dodge_left_t2_stageii.npy
+  fps: 30.0
+  idx: 40
+  sub_motions:
+  - idx: 40
+    timings:
+      end: 2.566666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E15___block_left_middle_stageii.npy
+  fps: 30.0
+  idx: 41
+  sub_motions:
+  - idx: 41
+    timings:
+      end: 2.3333333333333335
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E12___block_left_low_stageii.npy
+  fps: 30.0
+  idx: 42
+  sub_motions:
+  - idx: 42
+    timings:
+      end: 5.766666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E3___advance_stageii.npy
+  fps: 30.0
+  idx: 43
+  sub_motions:
+  - idx: 43
+    timings:
+      end: 6.366666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E21___duck_left_stageii.npy
+  fps: 30.0
+  idx: 44
+  sub_motions:
+  - idx: 44
+    timings:
+      end: 2.7333333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E18___block_middle_low_stageii.npy
+  fps: 30.0
+  idx: 45
+  sub_motions:
+  - idx: 45
+    timings:
+      end: 3.0
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/MartialArtsWalksTurns_c3d-g1_retargeted/E13___block_right_high_stageii.npy
+  fps: 30.0
+  idx: 46
+  sub_motions:
+  - idx: 46
+    timings:
+      end: 3.1
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1General_c3d-g1_retargeted/General_A9_____Lie__forward__stageii.npy
+  fps: 30.0
+  idx: 47
+  sub_motions:
+  - idx: 47
+    timings:
+      end: 2.3666666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1General_c3d-g1_retargeted/General_A2___Sway_stageii.npy
+  fps: 30.0
+  idx: 48
+  sub_motions:
+  - idx: 48
+    timings:
+      end: 9.033333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1General_c3d-g1_retargeted/General_A10____Lie_Down_to_Crouch_stageii.npy
+  fps: 30.0
+  idx: 49
+  sub_motions:
+  - idx: 49
+    timings:
+      end: 7.533333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1General_c3d-g1_retargeted/General_A7___Crouch_stageii.npy
+  fps: 30.0
+  idx: 50
+  sub_motions:
+  - idx: 50
+    timings:
+      end: 6.0
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1General_c3d-g1_retargeted/General_A6___Lift_Box_stageii.npy
+  fps: 30.0
+  idx: 51
+  sub_motions:
+  - idx: 51
+    timings:
+      end: 4.933333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1General_c3d-g1_retargeted/General_A4___Look_Around_stageii.npy
+  fps: 30.0
+  idx: 52
+  sub_motions:
+  - idx: 52
+    timings:
+      end: 15.966666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1General_c3d-g1_retargeted/General_A12_____Military_Crawl_Backwards_stageii.npy
+  fps: 30.0
+  idx: 53
+  sub_motions:
+  - idx: 53
+    timings:
+      end: 16.466666666666665
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1General_c3d-g1_retargeted/General_A1___Stand_stageii.npy
+  fps: 30.0
+  idx: 54
+  sub_motions:
+  - idx: 54
+    timings:
+      end: 6.233333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1General_c3d-g1_retargeted/General_A8____Crourch_to_Lie__forward__stageii.npy
+  fps: 30.0
+  idx: 55
+  sub_motions:
+  - idx: 55
+    timings:
+      end: 6.6
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1General_c3d-g1_retargeted/General_A8___Crouch_to_Lie_Down_stageii.npy
+  fps: 30.0
+  idx: 56
+  sub_motions:
+  - idx: 56
+    timings:
+      end: 7.9
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1General_c3d-g1_retargeted/General_A3___Swing_Arms_While_Stand_stageii.npy
+  fps: 30.0
+  idx: 57
+  sub_motions:
+  - idx: 57
+    timings:
+      end: 5.733333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1General_c3d-g1_retargeted/General_A2___Sway_t3_stageii.npy
+  fps: 30.0
+  idx: 58
+  sub_motions:
+  - idx: 58
+    timings:
+      end: 9.733333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1General_c3d-g1_retargeted/General_A11_____Military_Crawl_Forward_stageii.npy
+  fps: 30.0
+  idx: 59
+  sub_motions:
+  - idx: 59
+    timings:
+      end: 10.633333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1General_c3d-g1_retargeted/General_A9_____Lie__forward__t2_stageii.npy
+  fps: 30.0
+  idx: 60
+  sub_motions:
+  - idx: 60
+    timings:
+      end: 8.3
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1General_c3d-g1_retargeted/General_A9____Lie_Down_stageii.npy
+  fps: 30.0
+  idx: 61
+  sub_motions:
+  - idx: 61
+    timings:
+      end: 11.633333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1General_c3d-g1_retargeted/General_A5___Pick_Up_Box_stageii.npy
+  fps: 30.0
+  idx: 62
+  sub_motions:
+  - idx: 62
+    timings:
+      end: 4.7
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male1General_c3d-g1_retargeted/General_A2___Sway_t2_stageii.npy
+  fps: 30.0
+  idx: 63
+  sub_motions:
+  - idx: 63
+    timings:
+      end: 9.366666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G9___roundhouse_right_t2_stageii.npy
+  fps: 30.0
+  idx: 64
+  sub_motions:
+  - idx: 64
+    timings:
+      end: 2.8333333333333335
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G3___Sidekick_leading_right_stageii.npy
+  fps: 30.0
+  idx: 65
+  sub_motions:
+  - idx: 65
+    timings:
+      end: 2.0
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G11___roundhouse_leading_right_stageii.npy
+  fps: 30.0
+  idx: 66
+  sub_motions:
+  - idx: 66
+    timings:
+      end: 3.3333333333333335
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G19___reverse_spin_cresent_left_stageii.npy
+  fps: 30.0
+  idx: 67
+  sub_motions:
+  - idx: 67
+    timings:
+      end: 3.2666666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/male2_Subject_Cal_2_stageii.npy
+  fps: 30.0
+  idx: 68
+  sub_motions:
+  - idx: 68
+    timings:
+      end: 2.2
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G5____back_kick_stageii.npy
+  fps: 30.0
+  idx: 69
+  sub_motions:
+  - idx: 69
+    timings:
+      end: 2.3
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G4__spinning_back_kick_stageii.npy
+  fps: 30.0
+  idx: 70
+  sub_motions:
+  - idx: 70
+    timings:
+      end: 2.7666666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G13___cresent_right_stageii.npy
+  fps: 30.0
+  idx: 71
+  sub_motions:
+  - idx: 71
+    timings:
+      end: 2.6
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G8____roundhouse_left_stageii.npy
+  fps: 30.0
+  idx: 72
+  sub_motions:
+  - idx: 72
+    timings:
+      end: 2.566666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G20____reverse_spin_cresent_right_stageii.npy
+  fps: 30.0
+  idx: 73
+  sub_motions:
+  - idx: 73
+    timings:
+      end: 2.8666666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G19___reverse_spin_cresent_left_t2_stageii.npy
+  fps: 30.0
+  idx: 74
+  sub_motions:
+  - idx: 74
+    timings:
+      end: 3.1666666666666665
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G18___push_kick_right_stageii.npy
+  fps: 30.0
+  idx: 75
+  sub_motions:
+  - idx: 75
+    timings:
+      end: 2.9
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G17___push_kick_left_stageii.npy
+  fps: 30.0
+  idx: 76
+  sub_motions:
+  - idx: 76
+    timings:
+      end: 4.566666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G15___roundhouse_body_right_stageii.npy
+  fps: 30.0
+  idx: 77
+  sub_motions:
+  - idx: 77
+    timings:
+      end: 2.966666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G10___roundhouse_leading_left_stageii.npy
+  fps: 30.0
+  idx: 78
+  sub_motions:
+  - idx: 78
+    timings:
+      end: 2.6333333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G9____roundhouse_right_stageii.npy
+  fps: 30.0
+  idx: 79
+  sub_motions:
+  - idx: 79
+    timings:
+      end: 1.8
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G7____capoera_stageii.npy
+  fps: 30.0
+  idx: 80
+  sub_motions:
+  - idx: 80
+    timings:
+      end: 2.3666666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G6____axe_kick_stageii.npy
+  fps: 30.0
+  idx: 81
+  sub_motions:
+  - idx: 81
+    timings:
+      end: 2.9
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G3___front_kick_stageii.npy
+  fps: 30.0
+  idx: 82
+  sub_motions:
+  - idx: 82
+    timings:
+      end: 2.3333333333333335
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G2___Sidekick_leading_left_stageii.npy
+  fps: 30.0
+  idx: 83
+  sub_motions:
+  - idx: 83
+    timings:
+      end: 2.8
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G16___double_kick_stageii.npy
+  fps: 30.0
+  idx: 84
+  sub_motions:
+  - idx: 84
+    timings:
+      end: 3.966666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G14___roundhouse_body_left_stageii.npy
+  fps: 30.0
+  idx: 85
+  sub_motions:
+  - idx: 85
+    timings:
+      end: 2.7333333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsKicks_c3d-g1_retargeted/G12___cresent_left_stageii.npy
+  fps: 30.0
+  idx: 86
+  sub_motions:
+  - idx: 86
+    timings:
+      end: 2.7666666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsPunches_c3d-g1_retargeted/E8___uppercut_right_stageii.npy
+  fps: 30.0
+  idx: 87
+  sub_motions:
+  - idx: 87
+    timings:
+      end: 2.566666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsPunches_c3d-g1_retargeted/E7___uppercut_left_stageii.npy
+  fps: 30.0
+  idx: 88
+  sub_motions:
+  - idx: 88
+    timings:
+      end: 2.6
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsPunches_c3d-g1_retargeted/E2____Jab_right_stageii.npy
+  fps: 30.0
+  idx: 89
+  sub_motions:
+  - idx: 89
+    timings:
+      end: 2.8333333333333335
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsPunches_c3d-g1_retargeted/E1____Jab_left_stageii.npy
+  fps: 30.0
+  idx: 90
+  sub_motions:
+  - idx: 90
+    timings:
+      end: 3.3333333333333335
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsPunches_c3d-g1_retargeted/E14___body_cross_right_stageii.npy
+  fps: 30.0
+  idx: 91
+  sub_motions:
+  - idx: 91
+    timings:
+      end: 2.466666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsPunches_c3d-g1_retargeted/E13___body_cross_left_stageii.npy
+  fps: 30.0
+  idx: 92
+  sub_motions:
+  - idx: 92
+    timings:
+      end: 1.9333333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsPunches_c3d-g1_retargeted/E12___backfist_right_stageii.npy
+  fps: 30.0
+  idx: 93
+  sub_motions:
+  - idx: 93
+    timings:
+      end: 2.466666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsPunches_c3d-g1_retargeted/E11___backfist_left_stageii.npy
+  fps: 30.0
+  idx: 94
+  sub_motions:
+  - idx: 94
+    timings:
+      end: 2.3666666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsPunches_c3d-g1_retargeted/E10___body_hook_right_stageii.npy
+  fps: 30.0
+  idx: 95
+  sub_motions:
+  - idx: 95
+    timings:
+      end: 2.5
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsPunches_c3d-g1_retargeted/E9___body_hook_left_stageii.npy
+  fps: 30.0
+  idx: 96
+  sub_motions:
+  - idx: 96
+    timings:
+      end: 2.7666666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsPunches_c3d-g1_retargeted/E5____hook_left_stageii.npy
+  fps: 30.0
+  idx: 97
+  sub_motions:
+  - idx: 97
+    timings:
+      end: 2.7333333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsPunches_c3d-g1_retargeted/E4____cross_right_stageii.npy
+  fps: 30.0
+  idx: 98
+  sub_motions:
+  - idx: 98
+    timings:
+      end: 2.466666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsPunches_c3d-g1_retargeted/E16___body_jab_left_stageii.npy
+  fps: 30.0
+  idx: 99
+  sub_motions:
+  - idx: 99
+    timings:
+      end: 2.566666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsPunches_c3d-g1_retargeted/E14___body_cross_left_t2_stageii.npy
+  fps: 30.0
+  idx: 100
+  sub_motions:
+  - idx: 100
+    timings:
+      end: 2.2
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsPunches_c3d-g1_retargeted/E11___body_hook_right_t2_stageii.npy
+  fps: 30.0
+  idx: 101
+  sub_motions:
+  - idx: 101
+    timings:
+      end: 2.466666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsPunches_c3d-g1_retargeted/E6____hook_right_stageii.npy
+  fps: 30.0
+  idx: 102
+  sub_motions:
+  - idx: 102
+    timings:
+      end: 2.6
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsPunches_c3d-g1_retargeted/E3____cross_left_stageii.npy
+  fps: 30.0
+  idx: 103
+  sub_motions:
+  - idx: 103
+    timings:
+      end: 3.2666666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsPunches_c3d-g1_retargeted/E15___body_jab_right_stageii.npy
+  fps: 30.0
+  idx: 104
+  sub_motions:
+  - idx: 104
+    timings:
+      end: 1.7333333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsStances_c3d-g1_retargeted/D9___warm_up_to_ready_to_warm_up_stageii.npy
+  fps: 30.0
+  idx: 105
+  sub_motions:
+  - idx: 105
+    timings:
+      end: 8.7
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsStances_c3d-g1_retargeted/D8___bow_to_ready_stageii.npy
+  fps: 30.0
+  idx: 106
+  sub_motions:
+  - idx: 106
+    timings:
+      end: 4.3
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsStances_c3d-g1_retargeted/D14__ready_to_crouch_stageii.npy
+  fps: 30.0
+  idx: 107
+  sub_motions:
+  - idx: 107
+    timings:
+      end: 3.3333333333333335
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsStances_c3d-g1_retargeted/D12___ready_to_taunt_two_to_ready_stageii.npy
+  fps: 30.0
+  idx: 108
+  sub_motions:
+  - idx: 108
+    timings:
+      end: 5.4
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsStances_c3d-g1_retargeted/D11___ready_to_taunt_one_to_ready_stageii.npy
+  fps: 30.0
+  idx: 109
+  sub_motions:
+  - idx: 109
+    timings:
+      end: 5.4
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsStances_c3d-g1_retargeted/D7___walk_to_bow_stageii.npy
+  fps: 30.0
+  idx: 110
+  sub_motions:
+  - idx: 110
+    timings:
+      end: 7.1
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsStances_c3d-g1_retargeted/D13__crouch_to_ready_stageii.npy
+  fps: 30.0
+  idx: 111
+  sub_motions:
+  - idx: 111
+    timings:
+      end: 3.7666666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsStances_c3d-g1_retargeted/D9___t2___male2_blanks_stageii.npy
+  fps: 30.0
+  idx: 112
+  sub_motions:
+  - idx: 112
+    timings:
+      end: 5.833333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsStances_c3d-g1_retargeted/D5___ready_to_walk_away_stageii.npy
+  fps: 30.0
+  idx: 113
+  sub_motions:
+  - idx: 113
+    timings:
+      end: 4.466666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsStances_c3d-g1_retargeted/D4___ready_to_relax_stageii.npy
+  fps: 30.0
+  idx: 114
+  sub_motions:
+  - idx: 114
+    timings:
+      end: 4.1
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsStances_c3d-g1_retargeted/D3___run_to_ready_stageii.npy
+  fps: 30.0
+  idx: 115
+  sub_motions:
+  - idx: 115
+    timings:
+      end: 2.6666666666666665
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsStances_c3d-g1_retargeted/D1___stand_to_ready_stageii.npy
+  fps: 30.0
+  idx: 116
+  sub_motions:
+  - idx: 116
+    timings:
+      end: 2.966666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsStances_c3d-g1_retargeted/D10___victory_2_stageii.npy
+  fps: 30.0
+  idx: 117
+  sub_motions:
+  - idx: 117
+    timings:
+      end: 10.666666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsStances_c3d-g1_retargeted/D9___victory_1_stageii.npy
+  fps: 30.0
+  idx: 118
+  sub_motions:
+  - idx: 118
+    timings:
+      end: 13.233333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsStances_c3d-g1_retargeted/D2___walk_to_ready_stageii.npy
+  fps: 30.0
+  idx: 119
+  sub_motions:
+  - idx: 119
+    timings:
+      end: 4.4
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsStances_c3d-g1_retargeted/D16___switch_stance_and_bounce_stageii.npy
+  fps: 30.0
+  idx: 120
+  sub_motions:
+  - idx: 120
+    timings:
+      end: 4.9
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2MartialArtsStances_c3d-g1_retargeted/D15___switch_stance_stageii.npy
+  fps: 30.0
+  idx: 121
+  sub_motions:
+  - idx: 121
+    timings:
+      end: 3.066666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C5___walk_to_run_stageii.npy
+  fps: 30.0
+  idx: 122
+  sub_motions:
+  - idx: 122
+    timings:
+      end: 3.566666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C4___run_to_walk_a_stageii.npy
+  fps: 30.0
+  idx: 123
+  sub_motions:
+  - idx: 123
+    timings:
+      end: 3.8666666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C26___run_to_crouch_stageii.npy
+  fps: 30.0
+  idx: 124
+  sub_motions:
+  - idx: 124
+    timings:
+      end: 2.3666666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C24___quick_sidestep_left_stageii.npy
+  fps: 30.0
+  idx: 125
+  sub_motions:
+  - idx: 125
+    timings:
+      end: 2.033333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C20___run_to_pickup_box_stageii.npy
+  fps: 30.0
+  idx: 126
+  sub_motions:
+  - idx: 126
+    timings:
+      end: 2.933333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C19___run_to_jump_to_walk_stageii.npy
+  fps: 30.0
+  idx: 127
+  sub_motions:
+  - idx: 127
+    timings:
+      end: 3.566666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C18___run_to_hop_to_walk_stageii.npy
+  fps: 30.0
+  idx: 128
+  sub_motions:
+  - idx: 128
+    timings:
+      end: 4.533333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C14___run_turn_right_90_stageii.npy
+  fps: 30.0
+  idx: 129
+  sub_motions:
+  - idx: 129
+    timings:
+      end: 3.2
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C9___run_backwards_turn_run_forward_stageii.npy
+  fps: 30.0
+  idx: 130
+  sub_motions:
+  - idx: 130
+    timings:
+      end: 3.6
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C7___run_backwards_t2_stageii.npy
+  fps: 30.0
+  idx: 131
+  sub_motions:
+  - idx: 131
+    timings:
+      end: 3.2333333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C6___stand_to_run_backwards_stageii.npy
+  fps: 30.0
+  idx: 132
+  sub_motions:
+  - idx: 132
+    timings:
+      end: 5.833333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C17___run_change_direction_stageii.npy
+  fps: 30.0
+  idx: 133
+  sub_motions:
+  - idx: 133
+    timings:
+      end: 3.066666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C16___run_turn_right_135_stageii.npy
+  fps: 30.0
+  idx: 134
+  sub_motions:
+  - idx: 134
+    timings:
+      end: 3.1666666666666665
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C11___run_turn_left_90_stageii.npy
+  fps: 30.0
+  idx: 135
+  sub_motions:
+  - idx: 135
+    timings:
+      end: 2.8333333333333335
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C8___run_backwards_to_stand_stageii.npy
+  fps: 30.0
+  idx: 136
+  sub_motions:
+  - idx: 136
+    timings:
+      end: 4.033333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C3___run_stageii.npy
+  fps: 30.0
+  idx: 137
+  sub_motions:
+  - idx: 137
+    timings:
+      end: 2.7333333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C23___put_down_box_to_run_stageii.npy
+  fps: 30.0
+  idx: 138
+  sub_motions:
+  - idx: 138
+    timings:
+      end: 3.2333333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C15___run_turn_right_45_stageii.npy
+  fps: 30.0
+  idx: 139
+  sub_motions:
+  - idx: 139
+    timings:
+      end: 3.1333333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C13___run_turn_left_135_stageii.npy
+  fps: 30.0
+  idx: 140
+  sub_motions:
+  - idx: 140
+    timings:
+      end: 3.1
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C12___run_turn_left_45_stageii.npy
+  fps: 30.0
+  idx: 141
+  sub_motions:
+  - idx: 141
+    timings:
+      end: 2.2
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C1___stand_to_run_stageii.npy
+  fps: 30.0
+  idx: 142
+  sub_motions:
+  - idx: 142
+    timings:
+      end: 4.1
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C4___run_to_walk_stageii.npy
+  fps: 30.0
+  idx: 143
+  sub_motions:
+  - idx: 143
+    timings:
+      end: 3.8666666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Running_c3d-g1_retargeted/C25___quick_sidestep_right_stageii.npy
+  fps: 30.0
+  idx: 144
+  sub_motions:
+  - idx: 144
+    timings:
+      end: 2.033333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/s007-g1_retargeted/QkWalk1_stageii.npy
+  fps: 30.0
+  idx: 145
+  sub_motions:
+  - idx: 145
+    timings:
+      end: 2.566666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C8____run_backwards_to_stand_stageii.npy
+  fps: 30.0
+  idx: 146
+  sub_motions:
+  - idx: 146
+    timings:
+      end: 4.433333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C7____run_backwards_stageii.npy
+  fps: 30.0
+  idx: 147
+  sub_motions:
+  - idx: 147
+    timings:
+      end: 3.1
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C5___walk_to_run_stageii.npy
+  fps: 30.0
+  idx: 148
+  sub_motions:
+  - idx: 148
+    timings:
+      end: 5.433333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C22____run_with_box_stageii.npy
+  fps: 30.0
+  idx: 149
+  sub_motions:
+  - idx: 149
+    timings:
+      end: 2.0
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C15____run_turn_right___45__stageii.npy
+  fps: 30.0
+  idx: 150
+  sub_motions:
+  - idx: 150
+    timings:
+      end: 2.1333333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C16____run_turn_right___135__stageii.npy
+  fps: 30.0
+  idx: 151
+  sub_motions:
+  - idx: 151
+    timings:
+      end: 2.3666666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C9____run_backwards_turn_run_forward_stageii.npy
+  fps: 30.0
+  idx: 152
+  sub_motions:
+  - idx: 152
+    timings:
+      end: 2.3
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C6___stand_to_run_backwards_stageii.npy
+  fps: 30.0
+  idx: 153
+  sub_motions:
+  - idx: 153
+    timings:
+      end: 7.5
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C24____side_step_left_stageii.npy
+  fps: 30.0
+  idx: 154
+  sub_motions:
+  - idx: 154
+    timings:
+      end: 3.966666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C10____run_backwards_stop_run_forward_stageii.npy
+  fps: 30.0
+  idx: 155
+  sub_motions:
+  - idx: 155
+    timings:
+      end: 5.1
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C4___Run_to_walk1_stageii.npy
+  fps: 30.0
+  idx: 156
+  sub_motions:
+  - idx: 156
+    timings:
+      end: 3.533333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C3___Run_stageii.npy
+  fps: 30.0
+  idx: 157
+  sub_motions:
+  - idx: 157
+    timings:
+      end: 1.7
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C27___crouch_to_run1_stageii.npy
+  fps: 30.0
+  idx: 158
+  sub_motions:
+  - idx: 158
+    timings:
+      end: 3.2333333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C26____run_to_crouch_stageii.npy
+  fps: 30.0
+  idx: 159
+  sub_motions:
+  - idx: 159
+    timings:
+      end: 3.0
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C25____side_step_right_stageii.npy
+  fps: 30.0
+  idx: 160
+  sub_motions:
+  - idx: 160
+    timings:
+      end: 4.3
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C21_s2____run_to_pick_up_box_stageii.npy
+  fps: 30.0
+  idx: 161
+  sub_motions:
+  - idx: 161
+    timings:
+      end: 2.566666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C13____run_turn_left__135__stageii.npy
+  fps: 30.0
+  idx: 162
+  sub_motions:
+  - idx: 162
+    timings:
+      end: 2.8666666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C11____run_turn_left__90__stageii.npy
+  fps: 30.0
+  idx: 163
+  sub_motions:
+  - idx: 163
+    timings:
+      end: 2.3333333333333335
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C14____run_turn_right___90__stageii.npy
+  fps: 30.0
+  idx: 164
+  sub_motions:
+  - idx: 164
+    timings:
+      end: 4.266666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C2___Run_to_stand_stageii.npy
+  fps: 30.0
+  idx: 165
+  sub_motions:
+  - idx: 165
+    timings:
+      end: 5.333333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C21____run_to_pick_up_box_stageii.npy
+  fps: 30.0
+  idx: 166
+  sub_motions:
+  - idx: 166
+    timings:
+      end: 4.833333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C20____run_to_jump_to_walk_stageii.npy
+  fps: 30.0
+  idx: 167
+  sub_motions:
+  - idx: 167
+    timings:
+      end: 4.0
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Running_c3d-g1_retargeted/C19____run_to_hop_to_walk_stageii.npy
+  fps: 30.0
+  idx: 168
+  sub_motions:
+  - idx: 168
+    timings:
+      end: 4.233333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B6___walk_backwards_to_stand_stageii.npy
+  fps: 30.0
+  idx: 169
+  sub_motions:
+  - idx: 169
+    timings:
+      end: 8.2
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B5___walk_backwards_stageii.npy
+  fps: 30.0
+  idx: 170
+  sub_motions:
+  - idx: 170
+    timings:
+      end: 11.533333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B2___walk_to_stand_stageii.npy
+  fps: 30.0
+  idx: 171
+  sub_motions:
+  - idx: 171
+    timings:
+      end: 5.7
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B25___crouch_to_walk1_stageii.npy
+  fps: 30.0
+  idx: 172
+  sub_motions:
+  - idx: 172
+    timings:
+      end: 5.933333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B24___walk_to_crouch_stageii.npy
+  fps: 30.0
+  idx: 173
+  sub_motions:
+  - idx: 173
+    timings:
+      end: 7.1
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B23___side_step_right_stageii.npy
+  fps: 30.0
+  idx: 174
+  sub_motions:
+  - idx: 174
+    timings:
+      end: 8.333333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B1___stand_to_walk_stageii.npy
+  fps: 30.0
+  idx: 175
+  sub_motions:
+  - idx: 175
+    timings:
+      end: 6.233333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B19___walk_to_pick_up_box_stageii.npy
+  fps: 30.0
+  idx: 176
+  sub_motions:
+  - idx: 176
+    timings:
+      end: 6.933333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B17___walk_to_hop_to_walk1_stageii.npy
+  fps: 30.0
+  idx: 177
+  sub_motions:
+  - idx: 177
+    timings:
+      end: 6.3
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B15___walk_turn_around__same_direction__stageii.npy
+  fps: 30.0
+  idx: 178
+  sub_motions:
+  - idx: 178
+    timings:
+      end: 10.633333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B13___walk_turn_right__45__stageii.npy
+  fps: 30.0
+  idx: 179
+  sub_motions:
+  - idx: 179
+    timings:
+      end: 8.333333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B11___walk_turn_left__135__stageii.npy
+  fps: 30.0
+  idx: 180
+  sub_motions:
+  - idx: 180
+    timings:
+      end: 9.366666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B10___walk_turn_left__45__stageii.npy
+  fps: 30.0
+  idx: 181
+  sub_motions:
+  - idx: 181
+    timings:
+      end: 7.933333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B12___walk_turn_right__90__stageii.npy
+  fps: 30.0
+  idx: 182
+  sub_motions:
+  - idx: 182
+    timings:
+      end: 7.766666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B22___side_step_left_stageii.npy
+  fps: 30.0
+  idx: 183
+  sub_motions:
+  - idx: 183
+    timings:
+      end: 9.2
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B21_s2___put_down_box_to_walk_stageii.npy
+  fps: 30.0
+  idx: 184
+  sub_motions:
+  - idx: 184
+    timings:
+      end: 11.5
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B14___walk_turn_right__135__stageii.npy
+  fps: 30.0
+  idx: 185
+  sub_motions:
+  - idx: 185
+    timings:
+      end: 8.966666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B16___walk_turn_change_direction_stageii.npy
+  fps: 30.0
+  idx: 186
+  sub_motions:
+  - idx: 186
+    timings:
+      end: 11.033333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B9___walk_turn_left__90__stageii.npy
+  fps: 30.0
+  idx: 187
+  sub_motions:
+  - idx: 187
+    timings:
+      end: 7.1
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B7___walk_backwards_turn_forwards_stageii.npy
+  fps: 30.0
+  idx: 188
+  sub_motions:
+  - idx: 188
+    timings:
+      end: 8.666666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B3___walk1_stageii.npy
+  fps: 30.0
+  idx: 189
+  sub_motions:
+  - idx: 189
+    timings:
+      end: 7.633333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B27__skip_to_walk1_stageii.npy
+  fps: 30.0
+  idx: 190
+  sub_motions:
+  - idx: 190
+    timings:
+      end: 6.733333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B21_s3___put_down_box_to_walk_stageii.npy
+  fps: 30.0
+  idx: 191
+  sub_motions:
+  - idx: 191
+    timings:
+      end: 10.766666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B21___put_down_box_to_walk_stageii.npy
+  fps: 30.0
+  idx: 192
+  sub_motions:
+  - idx: 192
+    timings:
+      end: 9.433333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B20___walk_with_box_stageii.npy
+  fps: 30.0
+  idx: 193
+  sub_motions:
+  - idx: 193
+    timings:
+      end: 4.3
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B18___walk_to_leap_to_walk_stageii.npy
+  fps: 30.0
+  idx: 194
+  sub_motions:
+  - idx: 194
+    timings:
+      end: 5.7
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B4___stand_to_walk_back_stageii.npy
+  fps: 30.0
+  idx: 195
+  sub_motions:
+  - idx: 195
+    timings:
+      end: 7.566666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1Walking_c3d-g1_retargeted/B2___walk_to_stand_t2_stageii.npy
+  fps: 30.0
+  idx: 196
+  sub_motions:
+  - idx: 196
+    timings:
+      end: 4.9
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2General_c3d-g1_retargeted/male2_Calibration_stageii.npy
+  fps: 30.0
+  idx: 197
+  sub_motions:
+  - idx: 197
+    timings:
+      end: 3.0
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2General_c3d-g1_retargeted/A8__Crouch_to_Lie_stageii.npy
+  fps: 30.0
+  idx: 198
+  sub_motions:
+  - idx: 198
+    timings:
+      end: 5.733333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2General_c3d-g1_retargeted/A7__Crouch_stageii.npy
+  fps: 30.0
+  idx: 199
+  sub_motions:
+  - idx: 199
+    timings:
+      end: 4.433333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2General_c3d-g1_retargeted/A6__Box_lift_stageii.npy
+  fps: 30.0
+  idx: 200
+  sub_motions:
+  - idx: 200
+    timings:
+      end: 11.1
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2General_c3d-g1_retargeted/A12__Crawl_Backwards_stageii.npy
+  fps: 30.0
+  idx: 201
+  sub_motions:
+  - idx: 201
+    timings:
+      end: 17.033333333333335
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2General_c3d-g1_retargeted/A11__Crawl_stageii.npy
+  fps: 30.0
+  idx: 202
+  sub_motions:
+  - idx: 202
+    timings:
+      end: 13.333333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2General_c3d-g1_retargeted/A1__Stand_stageii.npy
+  fps: 30.0
+  idx: 203
+  sub_motions:
+  - idx: 203
+    timings:
+      end: 3.8333333333333335
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2General_c3d-g1_retargeted/A9__Lie_stageii.npy
+  fps: 30.0
+  idx: 204
+  sub_motions:
+  - idx: 204
+    timings:
+      end: 3.1333333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2General_c3d-g1_retargeted/A3__Swing_arms_stageii.npy
+  fps: 30.0
+  idx: 205
+  sub_motions:
+  - idx: 205
+    timings:
+      end: 10.666666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2General_c3d-g1_retargeted/A2__Sway_stageii.npy
+  fps: 30.0
+  idx: 206
+  sub_motions:
+  - idx: 206
+    timings:
+      end: 10.666666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2General_c3d-g1_retargeted/A10__Lie_to_crouch_stageii.npy
+  fps: 30.0
+  idx: 207
+  sub_motions:
+  - idx: 207
+    timings:
+      end: 4.766666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2General_c3d-g1_retargeted/A4__Look_Around_stageii.npy
+  fps: 30.0
+  idx: 208
+  sub_motions:
+  - idx: 208
+    timings:
+      end: 16.066666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2General_c3d-g1_retargeted/A5__Pick_up_box_stageii.npy
+  fps: 30.0
+  idx: 209
+  sub_motions:
+  - idx: 209
+    timings:
+      end: 6.0
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B27____skip_to_walk_a_stageii.npy
+  fps: 30.0
+  idx: 210
+  sub_motions:
+  - idx: 210
+    timings:
+      end: 4.566666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B26____walk_to_skip_stageii.npy
+  fps: 30.0
+  idx: 211
+  sub_motions:
+  - idx: 211
+    timings:
+      end: 5.9
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B20____Walk_with_box_stageii.npy
+  fps: 30.0
+  idx: 212
+  sub_motions:
+  - idx: 212
+    timings:
+      end: 6.466666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B19____Walk_to_pickup_box_stageii.npy
+  fps: 30.0
+  idx: 213
+  sub_motions:
+  - idx: 213
+    timings:
+      end: 6.7
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B17____Walk_to_hop_to_walk_a_stageii.npy
+  fps: 30.0
+  idx: 214
+  sub_motions:
+  - idx: 214
+    timings:
+      end: 5.5
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B11____Walk_turn_left_135_stageii.npy
+  fps: 30.0
+  idx: 215
+  sub_motions:
+  - idx: 215
+    timings:
+      end: 6.5
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B10____Walk_turn_left_45_stageii.npy
+  fps: 30.0
+  idx: 216
+  sub_motions:
+  - idx: 216
+    timings:
+      end: 6.0
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B14____Walk_turn_right_45_t2_stageii.npy
+  fps: 30.0
+  idx: 217
+  sub_motions:
+  - idx: 217
+    timings:
+      end: 5.8
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B4___Stand_to_Walk_backwards_stageii.npy
+  fps: 30.0
+  idx: 218
+  sub_motions:
+  - idx: 218
+    timings:
+      end: 4.633333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B22____side_step_left_stageii.npy
+  fps: 30.0
+  idx: 219
+  sub_motions:
+  - idx: 219
+    timings:
+      end: 2.466666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B18____Walk_to_leap_to_walk_t3_stageii.npy
+  fps: 30.0
+  idx: 220
+  sub_motions:
+  - idx: 220
+    timings:
+      end: 6.133333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B18____Walk_to_leap_to_walk_stageii.npy
+  fps: 30.0
+  idx: 221
+  sub_motions:
+  - idx: 221
+    timings:
+      end: 2.8666666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B13____Walk_turn_right_90_stageii.npy
+  fps: 30.0
+  idx: 222
+  sub_motions:
+  - idx: 222
+    timings:
+      end: 5.633333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B9____Walk_turn_left_90_stageii.npy
+  fps: 30.0
+  idx: 223
+  sub_motions:
+  - idx: 223
+    timings:
+      end: 5.033333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B5____Walk_backwards_stageii.npy
+  fps: 30.0
+  idx: 224
+  sub_motions:
+  - idx: 224
+    timings:
+      end: 8.133333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B24____walk_to_crouch_stageii.npy
+  fps: 30.0
+  idx: 225
+  sub_motions:
+  - idx: 225
+    timings:
+      end: 6.133333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B23____side_step_right_stageii.npy
+  fps: 30.0
+  idx: 226
+  sub_motions:
+  - idx: 226
+    timings:
+      end: 3.0
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B21____put_down_box_to_walk_stageii.npy
+  fps: 30.0
+  idx: 227
+  sub_motions:
+  - idx: 227
+    timings:
+      end: 5.566666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B18____Walk_to_leap_to_walk_t2_stageii.npy
+  fps: 30.0
+  idx: 228
+  sub_motions:
+  - idx: 228
+    timings:
+      end: 4.733333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B15____Walk_turn_around_stageii.npy
+  fps: 30.0
+  idx: 229
+  sub_motions:
+  - idx: 229
+    timings:
+      end: 7.533333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B14____Walk_turn_right_45_stageii.npy
+  fps: 30.0
+  idx: 230
+  sub_motions:
+  - idx: 230
+    timings:
+      end: 4.1
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B17____Walk_to_hop_to_walk_stageii.npy
+  fps: 30.0
+  idx: 231
+  sub_motions:
+  - idx: 231
+    timings:
+      end: 5.5
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Male2Walking_c3d-g1_retargeted/B21____put_down_box_to_walk_a_stageii.npy
+  fps: 30.0
+  idx: 232
+  sub_motions:
+  - idx: 232
+    timings:
+      end: 5.566666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/s001-g1_retargeted/EricCamper04_stageii.npy
+  fps: 30.0
+  idx: 233
+  sub_motions:
+  - idx: 233
+    timings:
+      end: 16.166666666666668
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/s009-g1_retargeted/Sprint1_stageii.npy
+  fps: 30.0
+  idx: 234
+  sub_motions:
+  - idx: 234
+    timings:
+      end: 2.2333333333333334
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1General_c3d-g1_retargeted/A9___lie_t2_stageii.npy
+  fps: 30.0
+  idx: 235
+  sub_motions:
+  - idx: 235
+    timings:
+      end: 7.9
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1General_c3d-g1_retargeted/A8___crouch_to_lie_stageii.npy
+  fps: 30.0
+  idx: 236
+  sub_motions:
+  - idx: 236
+    timings:
+      end: 6.466666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1General_c3d-g1_retargeted/A7___crouch_stageii.npy
+  fps: 30.0
+  idx: 237
+  sub_motions:
+  - idx: 237
+    timings:
+      end: 5.066666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1General_c3d-g1_retargeted/A6___lift_box_stageii.npy
+  fps: 30.0
+  idx: 238
+  sub_motions:
+  - idx: 238
+    timings:
+      end: 8.4
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1General_c3d-g1_retargeted/A5___pick_up_box_stageii.npy
+  fps: 30.0
+  idx: 239
+  sub_motions:
+  - idx: 239
+    timings:
+      end: 6.3
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1General_c3d-g1_retargeted/A3___Swing_stageii.npy
+  fps: 30.0
+  idx: 240
+  sub_motions:
+  - idx: 240
+    timings:
+      end: 14.533333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1General_c3d-g1_retargeted/A2___Sway_t2_stageii.npy
+  fps: 30.0
+  idx: 241
+  sub_motions:
+  - idx: 241
+    timings:
+      end: 15.966666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1General_c3d-g1_retargeted/A12___crawl_backwards_stageii.npy
+  fps: 30.0
+  idx: 242
+  sub_motions:
+  - idx: 242
+    timings:
+      end: 22.066666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1General_c3d-g1_retargeted/A6__lift_box_t2_stageii.npy
+  fps: 30.0
+  idx: 243
+  sub_motions:
+  - idx: 243
+    timings:
+      end: 7.1
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1General_c3d-g1_retargeted/A11___crawl_forward_stageii.npy
+  fps: 30.0
+  idx: 244
+  sub_motions:
+  - idx: 244
+    timings:
+      end: 20.0
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1General_c3d-g1_retargeted/A4___look_stageii.npy
+  fps: 30.0
+  idx: 245
+  sub_motions:
+  - idx: 245
+    timings:
+      end: 21.3
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1General_c3d-g1_retargeted/A14___stand_to_skip_stageii.npy
+  fps: 30.0
+  idx: 246
+  sub_motions:
+  - idx: 246
+    timings:
+      end: 5.166666666666667
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1General_c3d-g1_retargeted/A10___lie_to_crouch_stageii.npy
+  fps: 30.0
+  idx: 247
+  sub_motions:
+  - idx: 247
+    timings:
+      end: 4.366666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1General_c3d-g1_retargeted/A3___Swing_t2_stageii.npy
+  fps: 30.0
+  idx: 248
+  sub_motions:
+  - idx: 248
+    timings:
+      end: 8.166666666666666
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1General_c3d-g1_retargeted/A2___Sway_stageii.npy
+  fps: 30.0
+  idx: 249
+  sub_motions:
+  - idx: 249
+    timings:
+      end: 12.033333333333333
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1General_c3d-g1_retargeted/A1___Stand_stageii.npy
+  fps: 30.0
+  idx: 250
+  sub_motions:
+  - idx: 250
+    timings:
+      end: 3.0
+      start: 0.0
+    weight: 1.0
+- file: /hpc/home/connect.yfang870/workspace/ACCAD/Female1General_c3d-g1_retargeted/A15___skip_to_stand_stageii.npy
+  fps: 30.0
+  idx: 251
+  sub_motions:
+  - idx: 251
+    timings:
+      end: 4.266666666666667
+      start: 0.0
+    weight: 1.0

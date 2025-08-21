@@ -1,0 +1,54 @@
+# @package _global_
+
+fabric:
+  _target_: lightning.fabric.Fabric
+  _convert_: all
+  accelerator: gpu
+  devices: ${ngpu}
+  num_nodes: ${nodes}
+  strategy:
+    _target_: lightning.fabric.strategies.DDPStrategy
+  precision: ${amp_precision}
+  loggers:
+    - _target_: lightning.fabric.loggers.TensorBoardLogger
+      root_dir: ${save_dir}
+
+# These are global variables that all levels of the config can access.
+## Compute setup
+ngpu: 1
+nodes: 1
+torch_deterministic: False
+amp_precision: 16-mixed  #16-mixed  32-true
+
+eval_overrides:
+  ngpu: 1
+  nodes: 1
+
+  fabric:
+    loggers: null
+
+
+# @package _global_
+
+# # @package _global_
+
+# fabric:
+#   _target_: lightning.fabric.Fabric
+#   _convert_: all
+#   accelerator: cuda            # 使用 CUDA
+#   devices: ${ngpu}             # 根据 ngpu 控制卡数
+#   num_nodes: ${nodes}
+#   precision: 16-mixed          # 全局混合精度
+#   strategy:
+#     _target_: lightning.fabric.strategies.FSDPStrategy
+#     # 仅开启 CPU 卸载，混合精度由上面的 precision 插件自动处理
+#     cpu_offload: true
+#   loggers:
+#     - _target_: lightning.fabric.loggers.TensorBoardLogger
+#       root_dir: ${save_dir}
+
+# # 全局变量
+# ngpu: 2
+# nodes: 1
+# torch_deterministic: False
+# amp_precision: 16-mixed

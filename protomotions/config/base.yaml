@@ -1,0 +1,50 @@
+# First we define the global structures that will be used by all the configs.
+defaults:
+  - base/fabric
+  - base/hydra
+  - base/structure
+
+# These are global variables that all levels of the config can access.
+## Experiment setup
+seed: 0
+training_max_steps: 10000000000
+codebase_version: 1.0  # this is recorded to enable auto-conversion of models between different versions of the codebase
+headless: True
+sync_motion: False
+
+### Checkpoint logic
+checkpoint: null
+
+### Naming and dir structure
+experiment_name: ???
+base_dir: results
+save_dir: ${base_dir}/${experiment_name}
+
+eval_overrides:
+  headless: False
+  num_envs: 1
+
+
+# config/base.yaml
+# # @package _global_
+
+# fabric:
+#   _target_: lightning.fabric.Fabric
+#   _convert_: all
+#   accelerator: cuda            # 使用 CUDA
+#   devices: ${ngpu}             # 根据 ngpu 控制卡数
+#   num_nodes: ${nodes}
+#   precision: 16-mixed          # 全局混合精度
+#   strategy:
+#     _target_: lightning.fabric.strategies.FSDPStrategy
+#     # 仅开启 CPU 卸载，混合精度由上面的 precision 插件自动处理
+#     cpu_offload: true
+#   loggers:
+#     - _target_: lightning.fabric.loggers.TensorBoardLogger
+#       root_dir: ${save_dir}
+
+# # 全局变量
+# ngpu: 2
+# nodes: 1
+# torch_deterministic: False
+# amp_precision: 16-mixed

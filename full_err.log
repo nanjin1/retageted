@@ -1,0 +1,19 @@
+Importing module 'gym_38' (/hpc/home/connect.yfang870/workspace/ProtoMotions/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+[Error] [carb] [Plugin: libcarb.gym.plugin.so] Could not load the dynamic library from /hpc/home/connect.yfang870/workspace/ProtoMotions/isaacgym/python/isaacgym/_bindings/linux-x86_64/libcarb.gym.plugin.so. Error: /lib64/libm.so.6: version `GLIBC_2.27' not found (required by /hpc/home/connect.yfang870/workspace/ProtoMotions/isaacgym/python/isaacgym/_bindings/linux-x86_64/libcarb.gym.plugin.so)
+[Warning] [carb] Potential plugin preload failed: /hpc/home/connect.yfang870/workspace/ProtoMotions/isaacgym/python/isaacgym/_bindings/linux-x86_64/libcarb.gym.plugin.so
+Setting GYM_USD_PLUG_INFO_PATH to /hpc/home/connect.yfang870/workspace/ProtoMotions/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+2025-07-31 17:04:30,252 - INFO - logger - logger initialized
+INFO:poselib:logger initialized
+protomotions/train_agent.py:44: UserWarning: 
+The version_base parameter is not specified.
+Please specify a compatability version level, or None.
+Will assume defaults for version 1.1
+  @hydra.main(config_path="config", config_name="base")
+/hpc/home/connect.yfang870/.conda/envs/pro2/lib/python3.8/site-packages/hydra/_internal/defaults_list.py:251: UserWarning: In 'base': Defaults list is missing `_self_`. See https://hydra.cc/docs/1.2/upgrades/1.0_to_1.1/default_composition_order for more information
+  warnings.warn(msg, UserWarning)
+Could not append to config. An item is already at 'num_envs'.
+Either remove + prefix: 'num_envs=256'
+Or add a second + to add or override 'num_envs': '++num_envs=256'
+
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.
